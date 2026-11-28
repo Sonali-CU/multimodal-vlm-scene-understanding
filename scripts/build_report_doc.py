@@ -87,9 +87,10 @@ def build_word_document():
     p_div_sp.paragraph_format.space_after = Pt(24)
 
     # Metadata Block Table
-    meta_tbl = doc.add_table(rows=6, cols=2)
+    meta_tbl = doc.add_table(rows=7, cols=2)
     meta_tbl.alignment = WD_TABLE_ALIGNMENT.CENTER
     meta_data = [
+        ('Project Repository:', 'https://github.com/Sonali-CU/multimodal-vlm-scene-understanding'),
         ('Primary Reasoning Backbone:', 'Qwen/Qwen2.5-VL-3B-Instruct (FP16 / SDPA Attention)'),
         ('Dense Vector Retrieval Engine:', 'openai/clip-vit-base-patch32 (512-dim Normalized L2 Embeddings)'),
         ('Empirical Baseline Model:', 'Salesforce/blip-image-captioning-base (Beam Search, width=3)'),

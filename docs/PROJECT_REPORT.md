@@ -1,6 +1,8 @@
 # Comprehensive Technical Report: Multimodal Vision-Language Architecture for Dense Scene Understanding, Knowledge Extraction, and Cross-Modal Search
 
 **Project Title:** Multimodal LLM-Based Automatic Image Captioning & Semantic Understanding  
+**Author / GitHub Username:** Sonali-CU  
+**GitHub Repository:** [https://github.com/Sonali-CU/multimodal-vlm-scene-understanding](https://github.com/Sonali-CU/multimodal-vlm-scene-understanding)  
 **Core Backbones:** `Qwen2.5-VL-3B-Instruct` · `CLIP ViT-B/32` · `BLIP-base (Baseline)`  
 **Evaluation Benchmark:** Flickr30k Test Split ($N=40$ empirical evaluation)  
 **Deployment Interface:** Modular 3-Tab Gradio Application  

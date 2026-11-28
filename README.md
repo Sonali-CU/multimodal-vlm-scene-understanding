@@ -250,7 +250,7 @@ To evaluate the model's capacity for structured information extraction, images w
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/your-username/multimodal-vlm-project.git
+git clone https://github.com/Sonali-CU/multimodal-vlm-project.git
 cd multimodal-vlm-project
 ```
 
@@ -310,7 +310,7 @@ If you use this project or its benchmark results in your research, please cite:
   author = {Project Author},
   title = {Multimodal LLM-Based Automatic Image Captioning, Semantic Understanding, and Vector Search},
   year = {2026},
-  url = {https://github.com/your-username/multimodal-vlm-project}
+  url = {https://github.com/Sonali-CU/multimodal-vlm-project}
 }
 
 @article{qwen2025vl,
