@@ -1,0 +1,5 @@
+System,BLEU-4,ROUGE-L,CIDEr,CLIPScore,Recall@1,Recall@5,Recall@10,Avg words
+Qwen2.5-VL (short prompt),0.2595,0.5082,0.7934,0.8066,0.9,1.0,1.0,13.7
+Qwen2.5-VL (detailed prompt),0.0273,0.1454,0.0,0.8508,1.0,1.0,1.0,126.775
+BLIP-base (baseline),0.2895,0.4703,0.6403,0.6967,0.7,0.95,1.0,7.775
+Human reference #1 (ceiling),,,,0.816,0.95,0.975,1.0,18.0

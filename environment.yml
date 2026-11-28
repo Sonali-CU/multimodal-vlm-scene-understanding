@@ -1,0 +1,22 @@
+name: multimodal-vlm
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - torch>=2.1.0
+      - torchvision>=0.16.0
+      - accelerate>=0.28.0
+      - transformers>=4.49.0
+      - qwen-vl-utils>=0.0.8
+      - datasets>=2.18.0
+      - pillow>=10.0.0
+      - numpy>=1.24.0
+      - pandas>=2.0.0
+      - pyyaml>=6.0
+      - pycocoevalcap>=1.2
+      - gradio>=4.20.0

@@ -1,0 +1,21 @@
+# Deep Learning Framework & Accelerators
+torch>=2.1.0
+torchvision>=0.16.0
+accelerate>=0.28.0
+
+# Vision-Language Models & Hugging Face Hub
+transformers>=4.49.0
+qwen-vl-utils>=0.0.8
+datasets>=2.18.0
+
+# Image Processing & Utilities
+pillow>=10.0.0
+numpy>=1.24.0
+pandas>=2.0.0
+pyyaml>=6.0
+
+# Evaluation Benchmarks
+pycocoevalcap>=1.2
+
+# Interactive Web Application
+gradio>=4.20.0
